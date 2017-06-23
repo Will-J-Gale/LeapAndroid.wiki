@@ -1,6 +1,7 @@
-Node.js is required to use this.
+**Node.js is required to use this.**
 
-When all files are downloaded, open up the folder where they are stored and type the command:
+When all files are downloaded, copy the contents of the **build** folder to the destination of your choice.
+Open up the Command Line in the folder you have created (the one with server.js inside) and run:
 
     npm start
 OR  
